@@ -30,7 +30,7 @@ Open to part-time engineering roles Jan–May 2027 and full-time roles from May 
 
 <table width="100%">
 <tr>
-<td width="33%" valign="top"><h3>Role fit</h3><p>Software Engineer | AI Engineer | Forward Deployed Engineer · QuantEdge AI – Trading Backtesting Platform · AMD OpenClaw Agentic Code Review &amp; Auto-Fix · Accelerating LLM Inference &amp; Kernel Optimization on AMD GPU</p></td>
+<td width="33%" valign="top"><h3>Role fit</h3><p>Software Engineer | AI Engineer | Forward Deployed Engineer</p></td>
 <td width="33%" valign="top"><h3>Public proof</h3><p>11 repositories · 0 stars</p></td>
 <td width="33%" valign="top"><h3>Momentum</h3><p>242 contributions · 81 active days</p></td>
 </tr>
